@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "I:\\VS\\NelsonLabs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|i:\\vs\\nelsonlabs\\nelsonlabs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|solutionrelative:nelsonlabs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|i:\\vs\\nelsonlabs\\nelsonlabs\\models\\tipoanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|solutionrelative:nelsonlabs\\models\\tipoanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|i:\\vs\\nelsonlabs\\nelsonlabs\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|solutionrelative:nelsonlabs\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|i:\\vs\\nelsonlabs\\nelsonlabs\\models\\muestra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|solutionrelative:nelsonlabs\\models\\muestra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|i:\\vs\\nelsonlabs\\nelsonlabs\\models\\laboratoristas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|solutionrelative:nelsonlabs\\models\\laboratoristas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|i:\\vs\\nelsonlabs\\nelsonlabs\\controllers\\pacientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|solutionrelative:nelsonlabs\\controllers\\pacientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|i:\\vs\\nelsonlabs\\nelsonlabs\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|solutionrelative:nelsonlabs\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|i:\\vs\\nelsonlabs\\nelsonlabs\\nelsonlabs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{417EAFCC-A0B6-4A4B-9999-E9CDE76AF3EB}|NelsonLabs\\NelsonLabs.csproj|solutionrelative:nelsonlabs\\nelsonlabs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Laboratoristas.cs",
+              "DocumentMoniker": "I:\\VS\\NelsonLabs\\NelsonLabs\\Models\\Laboratoristas.cs",
+              "RelativeDocumentMoniker": "NelsonLabs\\Models\\Laboratoristas.cs",
+              "ToolTip": "I:\\VS\\NelsonLabs\\NelsonLabs\\Models\\Laboratoristas.cs",
+              "RelativeToolTip": "NelsonLabs\\Models\\Laboratoristas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T21:36:09.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NelsonLabs.csproj",
+              "DocumentMoniker": "I:\\VS\\NelsonLabs\\NelsonLabs\\NelsonLabs.csproj",
+              "RelativeDocumentMoniker": "NelsonLabs\\NelsonLabs.csproj",
+              "ToolTip": "I:\\VS\\NelsonLabs\\NelsonLabs\\NelsonLabs.csproj",
+              "RelativeToolTip": "NelsonLabs\\NelsonLabs.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-11T21:19:08.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "I:\\VS\\NelsonLabs\\NelsonLabs\\Program.cs",
+              "RelativeDocumentMoniker": "NelsonLabs\\Program.cs",
+              "ToolTip": "I:\\VS\\NelsonLabs\\NelsonLabs\\Program.cs",
+              "RelativeToolTip": "NelsonLabs\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T21:24:53.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PacientesController.cs",
+              "DocumentMoniker": "I:\\VS\\NelsonLabs\\NelsonLabs\\Controllers\\PacientesController.cs",
+              "RelativeDocumentMoniker": "NelsonLabs\\Controllers\\PacientesController.cs",
+              "ToolTip": "I:\\VS\\NelsonLabs\\NelsonLabs\\Controllers\\PacientesController.cs",
+              "RelativeToolTip": "NelsonLabs\\Controllers\\PacientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T21:08:49.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "I:\\VS\\NelsonLabs\\NelsonLabs\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "NelsonLabs\\Data\\AppDbContext.cs",
+              "ToolTip": "I:\\VS\\NelsonLabs\\NelsonLabs\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "NelsonLabs\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T21:06:25.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TipoAnalisis.cs",
+              "DocumentMoniker": "I:\\VS\\NelsonLabs\\NelsonLabs\\Models\\TipoAnalisis.cs",
+              "RelativeDocumentMoniker": "NelsonLabs\\Models\\TipoAnalisis.cs",
+              "ToolTip": "I:\\VS\\NelsonLabs\\NelsonLabs\\Models\\TipoAnalisis.cs",
+              "RelativeToolTip": "NelsonLabs\\Models\\TipoAnalisis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T21:03:22.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Muestra.cs",
+              "DocumentMoniker": "I:\\VS\\NelsonLabs\\NelsonLabs\\Models\\Muestra.cs",
+              "RelativeDocumentMoniker": "NelsonLabs\\Models\\Muestra.cs",
+              "ToolTip": "I:\\VS\\NelsonLabs\\NelsonLabs\\Models\\Muestra.cs",
+              "RelativeToolTip": "NelsonLabs\\Models\\Muestra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T21:01:31.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Paciente.cs",
+              "DocumentMoniker": "I:\\VS\\NelsonLabs\\NelsonLabs\\Models\\Paciente.cs",
+              "RelativeDocumentMoniker": "NelsonLabs\\Models\\Paciente.cs",
+              "ToolTip": "I:\\VS\\NelsonLabs\\NelsonLabs\\Models\\Paciente.cs",
+              "RelativeToolTip": "NelsonLabs\\Models\\Paciente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T20:57:06.784Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
