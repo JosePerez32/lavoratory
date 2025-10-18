@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NelsonLabs")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6b74a4d46e6aebde54937197b5a7be0ff46ddb0")]
 [assembly: System.Reflection.AssemblyProductAttribute("NelsonLabs")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NelsonLabs")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
